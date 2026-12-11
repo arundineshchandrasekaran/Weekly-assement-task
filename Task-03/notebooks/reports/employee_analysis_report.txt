@@ -1,0 +1,41 @@
+
+EMPLOYEE DATA ANALYSIS REPORT
+=====================================
+
+Total Employees: 8
+
+Department-wise Employee Count:
+department
+IT         3
+Sales      2
+HR         2
+Finance    1
+
+Department-wise Average Salary:
+department  average_salary
+   Finance         90000.0
+        HR         48000.0
+        IT         67500.0
+     Sales         41000.0
+
+Highest Paid Employee:
+name          Karthik
+department    Finance
+salary        90000.0
+
+Lowest Paid Employee:
+name             Arun
+department      Sales
+salary        30000.0
+
+Missing Values:
+id            0
+name          0
+department    0
+salary        0
+city          0
+head          0
+budget        0
+
+=====================================
+REPORT COMPLETED
